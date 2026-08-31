@@ -9,8 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        include:
-          - language: cpp, csharp, python
+        language: ['cpp', 'csharp', 'python']
 
     permissions:
       # required for all workflows
